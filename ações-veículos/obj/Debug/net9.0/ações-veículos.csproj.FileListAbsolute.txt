@@ -1,0 +1,4 @@
+C:\Users\Pichau\Desktop\Projetos de Henrique Pereira Pontes\ações-veículos\ações-veículos\obj\Debug\net9.0\ações-veículos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pichau\Desktop\Projetos de Henrique Pereira Pontes\ações-veículos\ações-veículos\obj\Debug\net9.0\ações-veículos.AssemblyInfoInputs.cache
+C:\Users\Pichau\Desktop\Projetos de Henrique Pereira Pontes\ações-veículos\ações-veículos\obj\Debug\net9.0\ações-veículos.AssemblyInfo.cs
+C:\Users\Pichau\Desktop\Projetos de Henrique Pereira Pontes\ações-veículos\ações-veículos\obj\Debug\net9.0\ações-veículos.csproj.CoreCompileInputs.cache
